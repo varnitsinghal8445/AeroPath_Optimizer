@@ -1,0 +1,335 @@
+﻿{
+    "meta":  {
+                 "count":  2,
+                 "links":  {
+                               "self":  "https://test.api.amadeus.com/v2/shopping/flight-offers?originLocationCode=DEL\u0026destinationLocationCode=BOM\u0026departureDate=2025-06-22\u0026adults=1\u0026max=2"
+                           }
+             },
+    "data":  [
+                 {
+                     "type":  "flight-offer",
+                     "id":  "1",
+                     "source":  "GDS",
+                     "instantTicketingRequired":  false,
+                     "nonHomogeneous":  false,
+                     "oneWay":  false,
+                     "isUpsellOffer":  false,
+                     "lastTicketingDate":  "2025-06-14",
+                     "lastTicketingDateTime":  "2025-06-14",
+                     "numberOfBookableSeats":  1,
+                     "itineraries":  [
+                                         {
+                                             "duration":  "PT3H45M",
+                                             "segments":  [
+                                                              {
+                                                                  "departure":  {
+                                                                                    "iataCode":  "DEL",
+                                                                                    "terminal":  "3",
+                                                                                    "at":  "2025-06-22T14:30:00"
+                                                                                },
+                                                                  "arrival":  {
+                                                                                  "iataCode":  "BOM",
+                                                                                  "terminal":  "2",
+                                                                                  "at":  "2025-06-22T18:15:00"
+                                                                              },
+                                                                  "carrierCode":  "AI",
+                                                                  "number":  "636",
+                                                                  "aircraft":  {
+                                                                                   "code":  "32N"
+                                                                               },
+                                                                  "operating":  {
+                                                                                    "carrierCode":  "AI"
+                                                                                },
+                                                                  "duration":  "PT3H45M",
+                                                                  "stops":  [
+                                                                                {
+                                                                                    "iataCode":  "IDR",
+                                                                                    "duration":  "PT30M",
+                                                                                    "arrivalAt":  "2025-06-22T16:10:00",
+                                                                                    "departureAt":  "2025-06-22T16:40:00"
+                                                                                }
+                                                                            ],
+                                                                  "id":  "2",
+                                                                  "numberOfStops":  1,
+                                                                  "blacklistedInEU":  false
+                                                              }
+                                                          ]
+                                         }
+                                     ],
+                     "price":  {
+                                   "currency":  "EUR",
+                                   "total":  "73.80",
+                                   "base":  "62.00",
+                                   "fees":  [
+                                                {
+                                                    "amount":  "0.00",
+                                                    "type":  "SUPPLIER"
+                                                },
+                                                {
+                                                    "amount":  "0.00",
+                                                    "type":  "TICKETING"
+                                                }
+                                            ],
+                                   "grandTotal":  "73.80"
+                               },
+                     "pricingOptions":  {
+                                            "fareType":  [
+                                                             "PUBLISHED"
+                                                         ],
+                                            "includedCheckedBagsOnly":  true
+                                        },
+                     "validatingAirlineCodes":  [
+                                                    "AI"
+                                                ],
+                     "travelerPricings":  [
+                                              {
+                                                  "travelerId":  "1",
+                                                  "fareOption":  "STANDARD",
+                                                  "travelerType":  "ADULT",
+                                                  "price":  {
+                                                                "currency":  "EUR",
+                                                                "total":  "73.80",
+                                                                "base":  "62.00"
+                                                            },
+                                                  "fareDetailsBySegment":  [
+                                                                               {
+                                                                                   "segmentId":  "2",
+                                                                                   "cabin":  "ECONOMY",
+                                                                                   "fareBasis":  "LU1YXSII",
+                                                                                   "brandedFare":  "ECOVALU",
+                                                                                   "brandedFareLabel":  "ECO VALUE",
+                                                                                   "class":  "L",
+                                                                                   "includedCheckedBags":  {
+                                                                                                               "weight":  15,
+                                                                                                               "weightUnit":  "KG"
+                                                                                                           },
+                                                                                   "includedCabinBags":  {
+                                                                                                             "weight":  7,
+                                                                                                             "weightUnit":  "KG"
+                                                                                                         },
+                                                                                   "amenities":  [
+                                                                                                     {
+                                                                                                         "description":  "PRE RESERVED SEAT ASSIGNMENT",
+                                                                                                         "isChargeable":  false,
+                                                                                                         "amenityType":  "PRE_RESERVED_SEAT",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "MEAL SERVICES",
+                                                                                                         "isChargeable":  false,
+                                                                                                         "amenityType":  "MEAL",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "REFUNDABLE TICKET",
+                                                                                                         "isChargeable":  true,
+                                                                                                         "amenityType":  "BRANDED_FARES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "CHANGEABLE TICKET",
+                                                                                                         "isChargeable":  true,
+                                                                                                         "amenityType":  "BRANDED_FARES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "UPGRADE",
+                                                                                                         "isChargeable":  true,
+                                                                                                         "amenityType":  "UPGRADES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "FREE CHECKED BAGGAGE ALLOWANCE",
+                                                                                                         "isChargeable":  false,
+                                                                                                         "amenityType":  "BRANDED_FARES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     }
+                                                                                                 ]
+                                                                               }
+                                                                           ]
+                                              }
+                                          ]
+                 },
+                 {
+                     "type":  "flight-offer",
+                     "id":  "2",
+                     "source":  "GDS",
+                     "instantTicketingRequired":  false,
+                     "nonHomogeneous":  false,
+                     "oneWay":  false,
+                     "isUpsellOffer":  false,
+                     "lastTicketingDate":  "2025-06-14",
+                     "lastTicketingDateTime":  "2025-06-14",
+                     "numberOfBookableSeats":  4,
+                     "itineraries":  [
+                                         {
+                                             "duration":  "PT2H15M",
+                                             "segments":  [
+                                                              {
+                                                                  "departure":  {
+                                                                                    "iataCode":  "DEL",
+                                                                                    "terminal":  "3",
+                                                                                    "at":  "2025-06-22T12:35:00"
+                                                                                },
+                                                                  "arrival":  {
+                                                                                  "iataCode":  "BOM",
+                                                                                  "terminal":  "2",
+                                                                                  "at":  "2025-06-22T14:50:00"
+                                                                              },
+                                                                  "carrierCode":  "AI",
+                                                                  "number":  "2993",
+                                                                  "aircraft":  {
+                                                                                   "code":  "32N"
+                                                                               },
+                                                                  "operating":  {
+                                                                                    "carrierCode":  "AI"
+                                                                                },
+                                                                  "duration":  "PT2H15M",
+                                                                  "id":  "1",
+                                                                  "numberOfStops":  0,
+                                                                  "blacklistedInEU":  false
+                                                              }
+                                                          ]
+                                         }
+                                     ],
+                     "price":  {
+                                   "currency":  "EUR",
+                                   "total":  "76.95",
+                                   "base":  "65.00",
+                                   "fees":  [
+                                                {
+                                                    "amount":  "0.00",
+                                                    "type":  "SUPPLIER"
+                                                },
+                                                {
+                                                    "amount":  "0.00",
+                                                    "type":  "TICKETING"
+                                                }
+                                            ],
+                                   "grandTotal":  "76.95"
+                               },
+                     "pricingOptions":  {
+                                            "fareType":  [
+                                                             "PUBLISHED"
+                                                         ],
+                                            "includedCheckedBagsOnly":  true
+                                        },
+                     "validatingAirlineCodes":  [
+                                                    "AI"
+                                                ],
+                     "travelerPricings":  [
+                                              {
+                                                  "travelerId":  "1",
+                                                  "fareOption":  "STANDARD",
+                                                  "travelerType":  "ADULT",
+                                                  "price":  {
+                                                                "currency":  "EUR",
+                                                                "total":  "76.95",
+                                                                "base":  "65.00"
+                                                            },
+                                                  "fareDetailsBySegment":  [
+                                                                               {
+                                                                                   "segmentId":  "1",
+                                                                                   "cabin":  "ECONOMY",
+                                                                                   "fareBasis":  "LU1YXSII",
+                                                                                   "brandedFare":  "ECOVALU",
+                                                                                   "brandedFareLabel":  "ECO VALUE",
+                                                                                   "class":  "L",
+                                                                                   "includedCheckedBags":  {
+                                                                                                               "weight":  15,
+                                                                                                               "weightUnit":  "KG"
+                                                                                                           },
+                                                                                   "includedCabinBags":  {
+                                                                                                             "weight":  7,
+                                                                                                             "weightUnit":  "KG"
+                                                                                                         },
+                                                                                   "amenities":  [
+                                                                                                     {
+                                                                                                         "description":  "PRE RESERVED SEAT ASSIGNMENT",
+                                                                                                         "isChargeable":  false,
+                                                                                                         "amenityType":  "PRE_RESERVED_SEAT",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "MEAL SERVICES",
+                                                                                                         "isChargeable":  false,
+                                                                                                         "amenityType":  "MEAL",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "REFUNDABLE TICKET",
+                                                                                                         "isChargeable":  true,
+                                                                                                         "amenityType":  "BRANDED_FARES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "CHANGEABLE TICKET",
+                                                                                                         "isChargeable":  true,
+                                                                                                         "amenityType":  "BRANDED_FARES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "UPGRADE",
+                                                                                                         "isChargeable":  true,
+                                                                                                         "amenityType":  "UPGRADES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "description":  "FREE CHECKED BAGGAGE ALLOWANCE",
+                                                                                                         "isChargeable":  false,
+                                                                                                         "amenityType":  "BRANDED_FARES",
+                                                                                                         "amenityProvider":  {
+                                                                                                                                 "name":  "BrandedFare"
+                                                                                                                             }
+                                                                                                     }
+                                                                                                 ]
+                                                                               }
+                                                                           ]
+                                              }
+                                          ]
+                 }
+             ],
+    "dictionaries":  {
+                         "locations":  {
+                                           "BOM":  {
+                                                       "cityCode":  "BOM",
+                                                       "countryCode":  "IN"
+                                                   },
+                                           "DEL":  {
+                                                       "cityCode":  "DEL",
+                                                       "countryCode":  "IN"
+                                                   }
+                                       },
+                         "aircraft":  {
+                                          "32N":  "AIRBUS A320NEO"
+                                      },
+                         "currencies":  {
+                                            "EUR":  "EURO"
+                                        },
+                         "carriers":  {
+                                          "AI":  "AIR INDIA"
+                                      }
+                     }
+}
