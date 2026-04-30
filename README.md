@@ -1,4 +1,4 @@
-# AeroPath Voyage Finder
+# AeroPath_Optimizer
 
 A modern web application for searching and booking flights with real-time flight data from the Amadeus API.
 
